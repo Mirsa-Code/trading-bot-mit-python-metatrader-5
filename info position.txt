@@ -1,0 +1,14 @@
+
+
+
+
+TradePosition(ticket=43768114, time=1690816254, time_msc=1690816254472, time_update=1690816254,
+ time_update_msc=1690816254472, type=0, magic=0, identifier=43768114, 
+reason=0, volume=0.01, price_open=1.10236, sl=0.0, tp=0.0, price_current=1.10092, swap=-0.63,
+ profit=-1.31, symbol='EURUSD', comment='', external_id='')
+ 
+Close ist nicht möglich :  EURUSD 43768114 1690816254 False
+TradePosition(ticket=44312887, time=1691265092, time_msc=1691265092081, time_update=1691265092,
+time_update_msc=1691265092081, type=0, magic=0, identifier=44312887, 
+reason=0, volume=0.01, price_open=29036.1, sl=0.0, tp=0.0, price_current=29047.05, swap=0.0, profit=0.1,
+ symbol='BTCUSD', comment='', external_id='')
